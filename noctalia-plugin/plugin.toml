@@ -1,0 +1,26 @@
+id = "brenden/kbdlight"
+name = "Keyboard Backlight"
+version = "1.0.0"
+plugin_api = 43
+author = "brenden"
+license = "MIT"
+icon = "keyboard"
+description = "Drive the MacBook keyboard backlight animations (kbdlight) from the bar: effect, speed, brightness, reactive keys."
+tags = ["bar", "hardware", "keyboard"]
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+  [widget.actions]
+  middle = "none"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 420
+height = "content"
+max_height = 800
+placement = "floating"
+position = "center"
+layer = "overlay"

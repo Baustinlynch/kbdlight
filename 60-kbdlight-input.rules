@@ -1,0 +1,6 @@
+# Read access to the built-in keyboard for kbdlight's reactive effect.
+#
+# Must be numbered below 73: TAG+="uaccess" only produces an ACL when
+# 73-seat-late.rules runs the builtin later in the same pass. GROUP/MODE is a
+# belt-and-braces fallback for systems where the ACL does not land.
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="Apple Inc. Apple Internal Keyboard / Trackpad", TAG+="uaccess", GROUP="wheel", MODE="0660"

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Keyboard Backlight
+GenericName=Keyboard Backlight Effects
+Comment=Manage MacBook keyboard backlight animations
+Exec=kbdlight
+Icon=input-keyboard
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=backlight;keyboard;led;animation;breathe;

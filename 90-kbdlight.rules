@@ -1,0 +1,4 @@
+# Let the logged-in user drive the MacBook keyboard backlight without sudo.
+# Without this, kbdlight falls back to spawning brightnessctl per frame, which
+# works but costs CPU at 40 fps.
+SUBSYSTEM=="leds", KERNEL=="smc::kbd_backlight", ACTION=="add|change", RUN+="/bin/chgrp wheel /sys/%p/brightness", RUN+="/bin/chmod 0660 /sys/%p/brightness"
