@@ -73,7 +73,7 @@ local function render()
         text = "off"
     elseif cfg.effect == "reactive" then
         glyph = "keyboard-show"
-        text = "keys"
+        text = ""
     elseif not cfg.enabled then
         glyph = "keyboard-off"
         text = "hold"
